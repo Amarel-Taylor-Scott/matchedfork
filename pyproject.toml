@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matchedfork"
+version = "0.1.0"
+description = "Reproducible causal testing for interventions: run treatment and control from an identical state and the same seed (matched siblings) so the intervention is the only difference, plus sham, dose-response, and knockout-to-rescue protocols. Matched forking cancels seed-borne confounds that fool a naive unmatched comparison. Pure stdlib, deterministic, honestly validated."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["causal-inference", "ab-testing", "intervention", "matched-pairs",
+            "reproducibility", "confound", "dose-response", "ablation", "experiment"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.scripts]
+matchedfork = "matchedfork.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["matchedfork"]
