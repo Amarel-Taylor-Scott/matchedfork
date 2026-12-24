@@ -1,0 +1,12 @@
+{"from": "github:Amarel-Taylor-Scott/matchedfork/README.md#api", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/README.md#guarantees-each-mapped-to-a-test", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/README.md#limitations", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/README.md#the-four-protocols", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/README.md#why-matched-forking", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/matchedfork", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/matchedfork/__init__.py", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/matchedfork/__main__.py", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/matchedfork/cli.py", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/matchedfork/core.py", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/matchedfork/validate.py", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/matchedfork/tests", "to": "github:Amarel-Taylor-Scott/matchedfork", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

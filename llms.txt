@@ -1,0 +1,28 @@
+# matchedfork
+
+> Reproducible causal testing for interventions: run treatment and control from an identical state and the same seed (matched siblings) so the intervention is the only difference. Pairing cancels seed-borne confounds that fool a naive comparison. Plus sham, dose-response, knockout-to-rescue.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why matched forking](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/README.md#why-matched-forking): The trap in causal claims is the confound: something that changed alongside X and is the real driver.
+- [The four protocols](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/README.md#the-four-protocols): On a system where X does cause the effect (matchedfork demo):
+- [API](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/README.md#api): You provide run(seed, config) -> metric. matchedfork calls it with the same seed for paired arms.
+- [Guarantees (each mapped to a test)](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/README.md#guarantees-each-mapped-to-a-test): Detects a real cause; reports ~0 and non-significant when there is none (MatchedEffect); Matched forking is correct on a confounded system while the unmatched comparison is fooled
+- [Limitations](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/README.md#limitations): You must be able to fork from a matched state with a shared seed.
+
+## Parts
+
+- [matchedfork/__init__.py](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/matchedfork/__init__.py): matchedfork, reproducible causal testing for interventions. File matchedfork/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/matchedfork/cli.py): matchedfork command-line interface. File matchedfork/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/matchedfork/core.py): matchedfork, reproducible causal testing for interventions. Pure stdlib. File matchedfork/core.py.
+- [validate.py](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/matchedfork/validate.py): Honest validation: give matchedfork systems whose causal truth we know and check it gets them right. File matchedfork/validate.py.
+- [__main__.py](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/matchedfork/__main__.py): Enable python3 -m matchedfork. File matchedfork/__main__.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/matchedfork/blob/main/graph/connections.jsonl): what belongs to what
